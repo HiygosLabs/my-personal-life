@@ -1,0 +1,17 @@
+# Local settings and credentials
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.pem
+*.key
+*.log
+LOCAL.md
+.device
+.codex/
+.claude/
+.gemini/
+.antigravity/
+node_modules/
+__pycache__/
+/.agents/
